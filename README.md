@@ -3,8 +3,11 @@ This project involves the end-to-end database lifecycle of the Kaggle SuperStore
 Technical Highlights:
 
 Database Normalization: Decomposed a 21-column flat table into four relational tables: Customers, Products, Locations, and Orders.  
-Data Integrity: Implemented Primary Keys, Foreign Keys, and IDENTITY columns to ensure referential integrity across 51,290 records.  
+
+Data Integrity: Implemented Primary Keys, Foreign Keys, and IDENTITY columns to ensure referential integrity across 51,290 records. 
+ 
 Analytical Queries: Utilized INNER/LEFT JOINs, subqueries, and GROUP BY aggregations to perform deep-dive analysis on regional profitability and loss-making sub-categories.  
+
 Optimization: Created reusable SQL Views (vw_ProfitableOrders, vw_LossOrders, vw_YearlySummary) for streamlined reporting.  
 
 Key Business Insights:
